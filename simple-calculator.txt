@@ -1,0 +1,48 @@
+#include<stdio.h>
+#include<math.h>
+void main(){
+    int n1,n2,choice,res,pass,p;
+    printf("enter pass :");
+    scanf("%d",&pass);
+    p=0104;
+    if(pass==p)
+    {
+    printf("enter the number n1:");
+    scanf("%d",&n1);
+    printf("enter the numbe n2:");
+    scanf("%d",&n2);
+    printf("enter 1 for add\enter 2 for sub\enter 3 for mul\enter 4 for div\enter 5 for pow");
+    scanf("%d",&choice);
+    if(choice==1)
+    {
+        res=n1+n2;
+        printf("the result is : %d",res);
+    }
+    else if(choice==2)
+    {
+        res=n1-n2;
+        printf("the result is : %d",res);
+    }
+    else if(choice==3)
+    {
+        res=n1*n2;
+        printf("the redult is : %d",res);
+    }
+    else if(choice==4)
+    {
+        res==n1/n2;
+        printf("the result is : %d",res);
+    }
+    else if (choice==5)
+    {
+        res=pow(n1,n2);
+        printf("the result is : %d",res);
+    }
+    else
+    { printf("invalid choice");
+    }
+}
+    else
+    { printf("invalid pass");
+    }
+}
