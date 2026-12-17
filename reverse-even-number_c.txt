@@ -1,0 +1,29 @@
+#include <stdio.h>
+int main()
+{
+int a[6] = {1,2,3,4,5,6};
+int i, j, temp;
+i = 0;
+j = 5;
+while(i < j)
+{
+if(a[i] % 2 == 0 && a[j] % 2 == 0)
+{
+temp = a[i];
+a[i] = a[j];
+a[j] = temp;
+i++;
+j--;
+}else{
+if(a[i] % 2 != 0)
+i++;
+if(a[j] % 2 != 0)
+j--;
+}
+}
+printf("Output: ");
+for(i = 0; i < 6; i++)
+{
+printf("%d ", a[i]);
+}
+}
